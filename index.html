@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="m-8">
+
+  <header>
+    <ul class="flex *:flex-auto flex-wrap gap-2 *:p-3 *:rounded-2xl *:text-center *:text-white">
+      <li class="bg-orange-500 js-related">HTML</li>
+      <li class="bg-blue-500 js-related">CSS</li>
+      <li class="bg-green-700 js-related">TAILWIND</li>
+      <li class="bg-yellow-700 js-related">JAVASCRIPT</li>
+      <li class="bg-cyan-700 js-related">TYPESCRIPT</li>
+    </ul>
+  </header>
+
+  <h1 class="text-center my-12 text-3xl">Confira abaixo mais conteúdos sobre cada tech, ao clicar em uma tech você expande o conteúdo</h1>
+
+  <section class="p-5 bg-gray-600 mt-12 flex flex-col gap-6 *:text-white *:p-5 rounded-4xl *:rounded-4xl *:text-center">
+    <p class="element-related bg-orange-500">
+      HTML (HyperText Markup Language) é a linguagem padrão para estruturar páginas web, usando tags como
+      "p" para parágrafos ou
+      "h1" para títulos para organizar conteúdo como textos, links, imagens e vídeos, formando o "esqueleto" visual que o navegador exibe, diferentemente de linguagens de programação, focando na estrutura e não na funcionalidade dinâmica, sendo essencial para a web, complementado por CSS (estilo) e JavaScript (interatividade).
+    </p>
+    <p class="element-related bg-blue-500">
+      CSS (Cascading Style Sheets) é uma linguagem para estilizar páginas web, controlando aparência (cores, fontes, layout) e separando design do conteúdo (HTML). Ele usa seletores para aplicar regras (propriedades e valores) a elementos HTML, melhorando a estética e a organização do código, permitindo design consistente e responsivo (adaptável a diferentes telas).
+    </p>
+    <p class="bg-green-700 element-related">
+      Tailwind CSS serve para agilizar o desenvolvimento de interfaces web, permitindo estilizar elementos HTML diretamente no código, usando classes utilitárias pré-definidas (como bg-blue-500, text-center) em vez de escrever CSS tradicional em arquivos separados, o que torna o processo mais rápido, flexível e com menos código repetido, mantendo o controle total sobre o design.
+    </p>
+    <p class="bg-yellow-700 element-related">
+      JavaScript (JS) é uma linguagem de programação essencial para a web, usada para adicionar interatividade e comportamento dinâmico a sites, rodando diretamente no navegador (front-end) ou em servidores (back-end com Node.js). Ele manipula HTML e CSS para criar elementos como menus, animações, validação de formulários e gráficos, sendo uma das três tecnologias fundamentais da web junto com HTML e CSS, com uma sintaxe flexível e foco em eventos do usuário.
+    </p>
+    <p class="bg-cyan-700 element-related">
+      O TypeScript é um superconjunto do JavaScript que adiciona tipagem estática opcional e outros recursos modernos à linguagem. Ele foi projetado para ajudar a construir aplicações mais robustas e escaláveis, especialmente em projetos grandes e complexos, pois detecta erros em tempo de compilação, não apenas em tempo de execução.
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
